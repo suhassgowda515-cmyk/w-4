@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Weather - Interactive Data Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">⭐ ASTRABYTE INNOVATIONS</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="Randomuser.html">Randomuser</a>
+    <a href="weather.html" class="active">weather</a>
+    <a href="todolist.html">todolist</a>
+    <a href="productsearch.html">productsearch</a>
+  </nav>
+</header>
+
+<section class="sub-hero">
+  <h1>Weather Search</h1>
+  <p>Get real-time weather information for any city.</p>
+</section>
+
+<div class="container">
+
+<!-- RANDOM USER -->
+
+<div class="card" id="user-card">
+
+<h2>Random User Generator</h2>
+
+<button onclick="generateUser()">Generate User</button>
+
+<div id="userContainer"></div>
+
+</div>
+
+
+<!-- WEATHER -->
+
+<div class="card" id="weather-card">
+
+<h2>Weather Search</h2>
+
+<input type="text" id="cityInput" placeholder="Enter City">
+
+<button onclick="getWeather()">Search</button>
+
+<div id="weatherResult"></div>
+
+</div>
+
+
+<!-- TODO -->
+
+<div class="card" id="todo-card">
+
+<h2>To-Do List with Subtasks</h2>
+
+<input type="text" id="taskInput" placeholder="Main Task">
+
+<input type="text" id="subtaskInput" placeholder="Subtask">
+
+<button onclick="addTask()">Add Task</button>
+
+<ul id="taskList"></ul>
+
+<button onclick="generateUserFromTodo()">Generate User</button>
+
+</div>
+
+
+<!-- PRODUCT SEARCH -->
+
+<div class="card" id="product-card">
+
+<h2>Live Product Search</h2>
+
+<input type="text" id="searchBox" placeholder="Search products..." onkeyup="searchProducts()">
+
+<ul id="productList" class="hidden">
+
+<li>Laptop</li>
+<li>Phone</li>
+<li>Headphones</li>
+<li>Keyboard</li>
+<li>Mouse</li>
+<li>Camera</li>
+<li>Smartwatch</li>
+<li>Tablet</li>
+<li>Speaker</li>
+<li>Monitor</li>
+
+</ul>
+
+<button onclick="searchWeatherForProduct()">Search Weather</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
